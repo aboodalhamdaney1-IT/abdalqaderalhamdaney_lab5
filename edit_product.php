@@ -45,6 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {$name = trim($_POST['name'] ?? '');$
 <head>
   <meta charset="UTF-8">
   <title>واجهة تعديل المنتجات</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h2>واجهة تعديل المنتجات</h2>

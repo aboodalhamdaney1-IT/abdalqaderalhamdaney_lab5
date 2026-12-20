@@ -24,6 +24,7 @@ $products = $pdo->query("SELECT * FROM products ORDER BY id DESC")->fetchAll();
 <head>
   <meta charset="UTF-8">
   <title>واجهة المنتجات</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h2>واجهة المنتجات</h2>

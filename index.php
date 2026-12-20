@@ -1,5 +1,5 @@
 <?php
-require_once ____DIR____ . '/config/db.php';
+require_once __DIR__ . '/config/db.php';
 
 $error = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -45,3 +45,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <p><a href="register.php">إدارة المستخدمين / إنشاء حساب</a></p>
 </body>
 </html>
+<link rel="stylesheet" href="style.css">

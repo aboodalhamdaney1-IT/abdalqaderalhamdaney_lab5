@@ -8,6 +8,7 @@ $products = $pdo->query("SELECT * FROM products ORDER BY id DESC")->fetchAll();
 <head>
   <meta charset="UTF-8">
   <title>واجهة عرض منتجات المحل</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h2>واجهة عرض منتجات المحل</h2>

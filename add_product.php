@@ -34,6 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
   <meta charset="UTF-8">
   <title>واجهة إضافة منتج</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h2>واجهة إضافة منتج</h2>
